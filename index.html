@@ -172,6 +172,17 @@
   footer .sigw .sg{position:relative;display:inline-block;font-style:normal}
   footer .sigw .sg b{position:absolute;left:35%;top:50%;transform:translate(-50%,-50%) rotate(-90deg) scaleY(1.2);transform-origin:50% 50%;font:500 .05em/1 'Inter',system-ui,sans-serif;letter-spacing:-.005em;text-transform:uppercase;font-style:normal;color:#f7f6f3;-webkit-text-stroke:.04em #f7f6f3;paint-order:stroke fill;white-space:nowrap;pointer-events:none;user-select:none}
   footer{padding-bottom:0}
+
+  .reg{padding:0 32px 70px}
+  .lab{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);padding:0 0 22px}
+  .co{display:block;padding:34px 0;border-bottom:1px solid #dcdad3}
+  a.co{color:inherit;text-decoration:none;transition:opacity .25s}
+  a.co:hover{opacity:.6}
+  .co .desc{margin-top:8px;font-size:15px;color:#3a3a38;max-width:470px}
+  .co .visit{font-size:11px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid var(--fg);display:inline-block;margin-top:16px;padding-bottom:2px}
+  .co .top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap}
+  .co .name{font-family:'Instrument Serif',serif;font-size:clamp(26px,4vw,34px);font-weight:400}
+  .co .cat{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
 </style>
 </head>
 <body>
@@ -318,17 +329,16 @@ l-925 -5 -1 -117 c0 -65 3 -123 6 -129 5 -8 267 -11 921 -13 921 -2 948 -2
 
 <hr>
 
-<div class="wrap" style="text-align:center;padding:56px 0 72px">
+<div class="wrap" style="text-align:center;padding:56px 0 64px">
   <p style="font-size:16px;color:#3a3a38;max-width:420px;margin:0 auto;line-height:1.75">House of OE is the home of a group of companies and brands.</p>
 </div>
 
 
-<hr>
-
-<div class="wrap register">
-  <div class="row static" style="text-align:center">
-    <div class="name">seter</div>
-    <div class="cat">Project</div>
+<div class="wrap reg">
+  <div class="lab">The group</div>
+  <div style="border-top:1px solid #dcdad3">
+    <div class="co"><div class="top"><div class="name">seter</div><div class="cat">Project</div></div></div>
+    <a class="co" href="https://luvmyslf.com" target="_blank" rel="noopener"><div class="top"><div class="name">LuvMySlf</div><div class="cat">Lifestyle</div></div><p class="desc">Clothing and lifestyle brand.</p><span class="visit">luvmyslf.com →</span></a>
   </div>
 </div>
 
