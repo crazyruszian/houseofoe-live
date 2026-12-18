@@ -376,8 +376,8 @@ function fit(){try{
  var hm=asc*.5,w=(pr[0]*hm+pr[1])-(pl[0]*hm+pl[1]);
  var p=document.createElement('i');p.style.cssText='display:inline-block;width:0;height:0;vertical-align:baseline';L.appendChild(p);
  var Lr=L.getBoundingClientRect(),base=p.getBoundingClientRect().bottom-Lr.top;L.removeChild(p);
- var sy2=1.2,bfs=Math.max(3,.7*w/(.72*sy2));b.style.fontSize=bfs+'px';
- var capH=.72*bfs*sy2,xr=pr[0]*hm+pr[1],nrm=1/Math.sqrt(1+m*m),off=Math.max(0,capH/2+.03*w);
+ var sy2=1.2,bfs=Math.max(3,.86*w/(.72*sy2));b.style.fontSize=bfs+'px';
+ var capH=.72*bfs*sy2,xr=pr[0]*hm+pr[1],nrm=1/Math.sqrt(1+m*m),off=Math.max(0,capH/2-.05*w);
  b.style.left=(xr-off*nrm)+'px';b.style.top=(base-hm)+'px';
  b.style.transform='translate(-50%,-50%) rotate('+(-(90-ang))+'deg) scaleY('+sy2+')';
 }catch(e){}}
