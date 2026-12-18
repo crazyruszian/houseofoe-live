@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>House of OE</title>
-<meta name="description" content="House of OE is the home of a group of companies and brands — software, apps, lifestyle and real estate. Munich, Germany.">
+<meta name="description" content="House of OE is the home of a group of companies and brands. Munich, Germany.">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="icon" href="icon-32x32.png" sizes="32x32" type="image/png">
@@ -167,6 +167,11 @@
     .mark-stage{padding:88px 0 32px;}
 
   }
+
+  footer .sigw{margin-top:72px;padding-top:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(56px,14vw,210px);line-height:.95;letter-spacing:-.03em;color:#0d0d0d;white-space:nowrap;overflow:hidden;position:relative;text-align:center}
+  footer .sigw .sg{position:relative;display:inline-block;font-style:normal}
+  footer .sigw .sg b{position:absolute;left:35%;top:50%;transform:translate(-50%,-50%) rotate(-90deg) scaleY(1.2);transform-origin:50% 50%;font:500 .05em/1 'Inter',system-ui,sans-serif;letter-spacing:-.005em;text-transform:uppercase;font-style:normal;color:#f7f6f3;-webkit-text-stroke:.04em #f7f6f3;paint-order:stroke fill;white-space:nowrap;pointer-events:none;user-select:none}
+  footer{padding-bottom:0}
 </style>
 </head>
 <body>
@@ -313,10 +318,19 @@ l-925 -5 -1 -117 c0 -65 3 -123 6 -129 5 -8 267 -11 921 -13 921 -2 948 -2
 
 <hr>
 
-<div class="wrap" style="text-align:center;padding:56px 0 8px">
-  <p style="font-size:16px;color:#3a3a38;max-width:420px;margin:0 auto;line-height:1.75">House of OE is the home of a group of companies and brands — software, apps, lifestyle and real estate.</p>
+<div class="wrap" style="text-align:center;padding:56px 0 72px">
+  <p style="font-size:16px;color:#3a3a38;max-width:420px;margin:0 auto;line-height:1.75">House of OE is the home of a group of companies and brands.</p>
 </div>
 
+
+<hr>
+
+<div class="wrap register">
+  <div class="row static" style="text-align:center">
+    <div class="name">seter</div>
+    <div class="cat">Project</div>
+  </div>
+</div>
 
 <div class="wrap contact">
   <a href="mailto:oskar@houseofoe.com">oskar@houseofoe.com</a>
@@ -329,7 +343,37 @@ l-925 -5 -1 -117 c0 -65 3 -123 6 -129 5 -8 267 -11 921 -13 921 -2 948 -2
     <a href="imprint.html">Imprint</a>
     <a href="privacy.html">Privacy</a>
   </div>
+  <div class="sigw" aria-hidden="true"><i class="sg" data-r=".62,.88">H<b>Oskar Etinger</b></i>ouse of OE</div>
 </footer>
 
+<script>(function(){
+function fit(){try{
+ var L=document.querySelector('footer .sigw .sg'),b=L&&L.querySelector('b');if(!L||!b)return;
+ var ch=L.firstChild.textContent.charAt(0),r=(L.getAttribute('data-r')||'.2,.6').split(','),f0=+r[0],f1=+r[1];
+ var cs=getComputedStyle(L),fs=parseFloat(cs.fontSize);if(!fs)return;
+ var S=4,c=document.createElement('canvas'),W=Math.ceil(fs*1.4),H=Math.ceil(fs*1.4);
+ c.width=W*S;c.height=H*S;var x=c.getContext('2d');x.scale(S,S);
+ x.font=cs.fontStyle+' '+cs.fontWeight+' '+fs+'px '+cs.fontFamily;x.fillStyle='#000';x.textBaseline='alphabetic';
+ var ox=fs*.2,by=fs*1.1;x.fillText(ch,ox,by);
+ var asc=x.measureText(ch).actualBoundingBoxAscent;if(!asc)return;
+ var d=x.getImageData(0,0,c.width,c.height).data,ys=[],le=[],re=[];
+ for(var f=f0;f<=f1;f+=.025){var yy=Math.round((by-asc*f)*S),a=-1,z=-1;
+  for(var xx=0;xx<c.width;xx++){if(d[(yy*c.width+xx)*4+3]>128){if(a<0)a=xx;z=xx}else if(a>=0&&xx-z>S*2)break}
+  if(a>=0){ys.push(by-yy/S);le.push(a/S-ox);re.push((z+1)/S-ox)}}
+ if(ys.length<5)return;
+ function lf(X,Y){var n=X.length,sx=0,sy=0,sxy=0,sxx=0;for(var i=0;i<n;i++){sx+=X[i];sy+=Y[i];sxy+=X[i]*Y[i];sxx+=X[i]*X[i]}var m=(n*sxy-sx*sy)/(n*sxx-sx*sx);return[m,(sy-m*sx)/n]}
+ function mn(A){var t=0;for(var i=0;i<A.length;i++)t+=A[i];return t/A.length}var pl=[0,mn(le)],pr=[0,mn(re)],m=0,ang=0;
+ var hm=asc*.5,w=(pr[0]*hm+pr[1])-(pl[0]*hm+pl[1]);
+ var p=document.createElement('i');p.style.cssText='display:inline-block;width:0;height:0;vertical-align:baseline';L.appendChild(p);
+ var Lr=L.getBoundingClientRect(),base=p.getBoundingClientRect().bottom-Lr.top;L.removeChild(p);
+ var sy2=1.2,bfs=Math.max(3,.7*w/(.72*sy2));b.style.fontSize=bfs+'px';
+ var capH=.72*bfs*sy2,xr=pr[0]*hm+pr[1],nrm=1/Math.sqrt(1+m*m),off=Math.max(0,capH/2+.03*w);
+ b.style.left=(xr-off*nrm)+'px';b.style.top=(base-hm)+'px';
+ b.style.transform='translate(-50%,-50%) rotate('+(-(90-ang))+'deg) scaleY('+sy2+')';
+}catch(e){}}
+function go(){fit();if(window.ResizeObserver){var L=document.querySelector('footer .sigw .sg');if(L&&!L.__fit){L.__fit=1;new ResizeObserver(fit).observe(L)}}}
+if(document.fonts){if(document.fonts.ready)document.fonts.ready.then(go);if(document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',go)}
+window.addEventListener('load',go);setTimeout(go,300);setTimeout(go,1500);
+})();</script>
 </body>
 </html>
